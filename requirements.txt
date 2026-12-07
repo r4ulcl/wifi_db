@@ -1,8 +1,8 @@
-cryptography>=48.0.1
+cryptography>=51.0.1
 defusedxml==0.7.1
 nest_asyncio==1.6.0
 ftfy>=6.3.1
 pyshark==0.6
-pytest==9.1.1
+pytest==9.2.0
 Requests==2.34.2
-pytest-cov>=6.0.0
+pytest-cov>=7.1.0
